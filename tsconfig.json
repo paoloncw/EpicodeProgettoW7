@@ -1,0 +1,14 @@
+{
+  // Configurazione TypeScript del progetto SportsHub
+  "compilerOptions": {
+    "rootDir": "./assets/ts",      // dove scriviamo i file .ts
+    "outDir": "./assets/js",       // dove finiscono i .js compilati (caricati da index.html)
+    "target": "es2022",            // JavaScript moderno, supportato dai browser attuali
+    "lib": ["es2022", "dom"],      // "dom" = tipi di document, HTMLElement, fetch...
+    "module": "esnext",
+    "moduleDetection": "auto",     // script.ts resta uno script normale (niente import/export)
+    "strict": true,                // controlli di tipo rigorosi
+    "skipLibCheck": true
+  },
+  "include": ["assets/ts/**/*.ts"]
+}
